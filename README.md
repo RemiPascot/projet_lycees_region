@@ -16,3 +16,51 @@ Fichier des IPS : une ligne par lycée, IPS de la voie générale et technologiq
 Jeu : fr-en-indicateurs-de-resultat-des-lycees-gt_v2 (DEPP, data.education.gouv.fr), session post 2023
 Licence Ouverte 2.0
 A copier ou récupérer dans data
+
+## Installer 
+pip install pandas
+pip install matplotlib
+
+## Lancer
+python main.py
+
+Nombre de valeurs manquantes dans ival pour uai : 0
+Nombre de valeurs manquantes dans ival pour secteur : 0
+Nombre de valeurs manquantes dans ival pour taux_men_total : 0
+Nombre de valeurs manquantes dans ival pour va_men_total : 3
+
+Nombre de valeurs manquantes dans ips pour uai : 0
+Nombre de valeurs manquantes dans ips pour ips_voie_gt : 53
+
+% UAI dans IVAL pas dans IPS : 132 / 133
+% UAI dans IPS pas dans IVAL : 132 / 191
+
+Etablissement dans IVAL mais absent de IPS : 
+            uai secteur taux_men_total va_men_total
+12694  0720896H  public           80.0         -2.0
+
+Nombre d'établissement avant fusion 132
+Pertes après fusion par la gauche : -1
+
+Décompte des établissements : secteur
+privé sous contrat    63
+public                69
+dtype: int64
+
+Taux de mention moyen : secteur
+privé sous contrat    72.5
+public                61.1
+Name: taux_men_total, dtype: float64
+
+IPS moyen : secteur
+privé sous contrat    125.6
+public                115.4
+Name: ips_voie_gt, dtype: float64
+
+VA moyenne : secteur
+privé sous contrat   -1.7
+public               -4.1
+Name: va_men_total, dtype: float64
+
+Indice de corrélation entre l'IPS et le taux de mention : 0.68
+
