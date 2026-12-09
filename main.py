@@ -88,6 +88,7 @@ plt.title(" Coorélation entre IPS et Taux de mentions | Pays de la Loire | 2025
 plt.xlabel("Taux de mentions, en %")
 plt.ylabel("IPS de la voie générale et technologique")
 plt.legend()
+plt.savefig("figures/taux_mentions_ips_scatter.png")
 plt.show()
 
 # Affichage de taux de mentions par tranches de IPS par secteur
@@ -142,4 +143,5 @@ plt.title(" Coorélation entre IPS et Taux de mentions | Pays de la Loire | 2025
 plt.xlabel("Taux de mentions, en %")
 plt.ylabel("IPS de la voie générale et technologique")
 plt.legend()
+plt.savefig("figures/taux_mentions_ips_bar.png")
 plt.show()
