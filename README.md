@@ -64,3 +64,6 @@ Name: va_men_total, dtype: float64
 
 Indice de corrélation entre l'IPS et le taux de mention : 0.68
 
+## Restitution
+Notre analyse porte sur les 132 lycées généraux et technologiques des Pays de la Loire recensés en 2025. L'établissement 0720896H est exclu pour cause de valeur absente. Le taux de mentions moyen est de 72.5 % pour les 63 lycées privés sous contrat  et de 61.1 % pour les 69 lycées publics ; à IPS comparable (Q2_IPS), l'écart entre les deux secteurs est de moins de X points ; la valeur ajoutée moyenne est négative dans les deux secteurs (XX et XX points).
+
