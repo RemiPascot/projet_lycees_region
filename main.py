@@ -9,6 +9,11 @@ ival = pd.read_csv(
 )
 
 # Je centre l'analyse sur les Pays de la Loire et l'année 2025 et les établissements privés sous contrat ou public
+print()
+print(
+    "Je centre l'analyse sur les Pays de la Loire et l'année 2025 et les établissements privés sous contrat ou public"
+)
+print()
 ival = ival[
     (ival["libelle_region"] == "PAYS DE LA LOIRE")
     & (ival["annee"] == "2025")
@@ -21,10 +26,18 @@ ips = ips[
 ]
 
 # Je garde uniquement les colonnes utiles
+print()
+print("Je garde uniquement les colonnes utiles")
+print()
 ival = ival[["uai", "secteur", "taux_men_total", "va_men_total"]]
 ips = ips[["uai", "ips_voie_gt"]]
 
 # Je compte les valeurs manquantes de chaque colonne, je les affiche puis je vérifie que les uai des deux fichiers correspondent
+print()
+print(
+    "Je compte les valeurs manquantes de chaque colonne, je les affiche puis je vérifie que les uai des deux fichiers correspondent"
+)
+print()
 for colonnes in ival.columns:
     print(
         f"Nombre de valeurs manquantes dans ival pour {colonnes} : {ival[colonnes].isna().sum()}"
@@ -44,6 +57,8 @@ print()
 print(f"Etablissement dans IVAL mais absent de IPS : \n{ival[~check_uai_1]}")
 
 # Je fusionne mais deux dataframe
+print()
+print("Je fusionne mais deux dataframe")
 print()
 fusion = pd.merge(ival, ips, on="uai")
 print(f"Nombre d'établissement avant fusion {len(fusion)}")
@@ -69,6 +84,9 @@ print(
     f"Indice de corrélation entre l'IPS et le taux de mention : {round(correlation_IPS_mention, 2)}"
 )
 # Affichage de IPS et taux de mentions en nuage de points par secteur
+print()
+print("Affichage de IPS et taux de mentions en nuage de points par secteur")
+print()
 fusion_prive = fusion[fusion["secteur"] == "privé sous contrat"]
 fusion_public = fusion[fusion["secteur"] == "public"]
 
@@ -92,6 +110,8 @@ plt.savefig("figures/taux_mentions_ips_scatter.png")
 plt.show()
 
 # Affichage de taux de mentions par tranches de IPS par secteur
+print()
+print("Affichage de taux de mentions par tranches de IPS par secteur")
 print()
 
 categ = ["Q1_IPS", "Q2_IPS", "Q3_IPS", "Q4_IPS"]
