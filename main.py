@@ -92,6 +92,8 @@ plt.savefig("figures/taux_mentions_ips_scatter.png")
 plt.show()
 
 # Affichage de taux de mentions par tranches de IPS par secteur
+print()
+
 categ = ["Q1_IPS", "Q2_IPS", "Q3_IPS", "Q4_IPS"]
 fusion["quartile_ips"] = pd.qcut(fusion["ips_voie_gt"], q=4, labels=categ)
 fusion_prive = fusion[fusion["secteur"] == "privé sous contrat"]
@@ -145,3 +147,26 @@ plt.ylabel("IPS de la voie générale et technologique")
 plt.legend()
 plt.savefig("figures/taux_mentions_ips_bar.png")
 plt.show()
+
+# Quelques trucs dont j'ai besoin pour la partie Restitution du main.py
+print()
+print("Quelques trucs dont j'ai besoin pour la partie Restitution du main.py")
+print()
+for quartiles in [0, 0.25, 0.50, 0.75, 1]:
+    print(f"Quartiles d'IPS : {round(fusion['ips_voie_gt'].quantile(quartiles), 1)}")
+print()
+print(
+    f"Taux moyens public par quartiles : {round(fusion_public.groupby('quartile_ips')['taux_men_total'].mean(), 1)}"
+)
+print()
+print(
+    f"Valeur moyens public par quartiles : {round(fusion_public.groupby('quartile_ips')['va_men_total'].mean())}"
+)
+print()
+print(
+    f"Taux moyens prive par quartiles : {round(fusion_prive.groupby('quartile_ips')['taux_men_total'].mean(), 1)}"
+)
+print()
+print(
+    f"Valeur moyens prive par quartiles : {round(fusion_prive.groupby('quartile_ips')['va_men_total'].mean())}"
+)
