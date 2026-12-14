@@ -22,6 +22,8 @@ pip install pandas
 pip install matplotlib
 
 ## Lancer
+
+'''powershell
 python main.py
 
 (projet_lycees_region_V2) PS C:\projet_lycees_region_V2> python main.py
@@ -102,6 +104,12 @@ Q2_IPS    2.0
 Q3_IPS   -2.0
 Q4_IPS   -3.0
 Name: va_men_total, dtype: float64
+
+![Nuage de points](figures/taux_mentions_ips_scatter.png)
+![Nuage de points](taux_mentions_ips_bar.png)
+
+
+'''
 
 ## Restitution
 Notre analyse porte sur les 132 lycées généraux et technologiques des Pays de la Loire recensés en 2025. L'établissement 0720896H est exclu pour cause de valeur absente. Le taux de mentions moyen est de 72.5 % pour les 63 lycées privés sous contrat  et de 61.1 % pour les 69 lycées publics ; à IPS comparable (Q2_IPS soit un IPS entre 111.8 et 119.4), l'écart entre les deux secteurs est de 6.9 points ; la valeur ajoutée moyenne est différente dans les deux secteurs (-5 en public et 2 en privé).
