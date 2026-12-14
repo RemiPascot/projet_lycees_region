@@ -63,6 +63,7 @@ python main.py
 | **Public** | 69 | 61,1 % | 115,4 | -4,1 |
 
 > 💡 **Corrélation IPS / Taux de mentions :** **0,68** (forte corrélation positive entre l'origine sociale des élèves et le taux de mentions).
+![alt text](image-1.png)
 
 ### 3. Analyse par quartiles d'IPS
 
